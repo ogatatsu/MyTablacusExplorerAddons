@@ -1,0 +1,19 @@
+<TablacusExplorer>
+  <General>
+    <Version>1.00</Version>
+    <MinVersion>2023.9.13</MinVersion>
+    <pubDate>Wed, 04 Mar 2026 00:00:00 GMT</pubDate>
+    <Options>Common:0,6,7,8,9:0</Options>
+    <Level>2</Level>
+    <Creator>Claude Opus 4.6</Creator>
+    <License>MIT License</License>
+  </General>
+  <en>
+    <Name>Yet Another Open Instead</Name>
+    <Description>Open instead of Explorer (with toggle button)</Description>
+  </en>
+  <ja>
+    <Name>非公式 エクスプローラの代わりに開く</Name>
+    <Description>エクスプローラの代わりにTablacus Explorerで開きます（ボタンでON/OFF可能）</Description>
+  </ja>
+</TablacusExplorer>

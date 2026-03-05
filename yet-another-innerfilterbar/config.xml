@@ -1,0 +1,19 @@
+<TablacusExplorer>
+  <General>
+    <Version>1.00</Version>
+    <MinVersion>2025.6.2</MinVersion>
+    <pubDate>Mon, 03 Mar 2026 00:00:00 GMT</pubDate>
+    <Options>Common:0,5,7,8,9:0</Options>
+    <Level>2</Level>
+    <Creator>Claude Opus 4.6</Creator>
+    <License>MIT License</License>
+  </General>
+  <en>
+    <Name>Yet Another Inner Filter Bar</Name>
+    <Description>Filter bar for each pane (Enter key only)</Description>
+  </en>
+  <ja>
+    <Name>非公式 Inner フィルターバー</Name>
+    <Description>ペイン毎の検索バー（Enterキーのみで適用）</Description>
+  </ja>
+</TablacusExplorer>

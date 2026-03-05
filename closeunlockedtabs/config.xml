@@ -1,0 +1,19 @@
+<TablacusExplorer>
+  <General>
+    <Version>1.00</Version>
+    <MinVersion>2021.4.1</MinVersion>
+    <pubDate>Mon, 03 Mar 2026 00:00:00 GMT</pubDate>
+    <Options>Common:0:0</Options>
+    <Level>2</Level>
+    <Creator>Claude Opus 4.6</Creator>
+    <License>MIT License</License>
+  </General>
+  <en>
+    <Name>Close Unlocked Tabs</Name>
+    <Description>Close all unlocked tabs when the application closes</Description>
+  </en>
+  <ja>
+    <Name>ロックされていないタブを閉じる</Name>
+    <Description>アプリ終了時にロックされていないタブをすべて閉じる</Description>
+  </ja>
+</TablacusExplorer>

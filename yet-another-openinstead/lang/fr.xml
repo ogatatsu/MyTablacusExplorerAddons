@@ -1,0 +1,6 @@
+<resources>
+  <text s="Button Text">Texte du bouton</text>
+  <text s="Real Folders">Dossiers réels</text>
+  <text s="Special Folders">Dossiers spéciaux</text>
+  <text s="Take over the Explorer view">Reprendre l'affichage de l'Explorateur Windows</text>
+</resources>
